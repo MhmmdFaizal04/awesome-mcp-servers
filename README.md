@@ -213,7 +213,7 @@ Maintained by Anthropic — battle-tested, production ready.
 
 ## Finance & Data
 
-| [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) | Local macOS CLI and stdio MCP payments with foreground owner approval for signing. | TypeScript | ⭐⭐ |
+| [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) | Local macOS CLI and stdio MCP payments with an owner-set x402 policy and terminal approval for direct transfers. | TypeScript | ⭐⭐ |
 | Server | Description | Language | Stars |
 |--------|-------------|----------|-------|
 | [alpaca](https://github.com/alpacahq/alpaca-mcp) | Alpaca — stock trading, market data, portfolio | TypeScript | ⭐⭐⭐ |
