@@ -195,6 +195,7 @@ Maintained by Anthropic — battle-tested, production ready.
 | [shopify](https://github.com/shopify/dev-mcp) | Shopify — products, orders, customers, storefront | TypeScript | ⭐⭐⭐⭐ |
 | [hubspot](https://github.com/hubspot/mcp-server) | HubSpot CRM — contacts, deals, companies | TypeScript | ⭐⭐⭐ |
 | [maps-platform](https://github.com/googlemaps/js-maps-mcp) | Google Maps Platform — places, routes, geocoding | TypeScript | ⭐⭐⭐ |
+| [OpenAny](https://github.com/siopenany/openany-mcp) | The B2A Gateway — models, data APIs, and tools for your agent; 168+ models and 4,200+ APIs; pay per use | Go | ⭐⭐⭐⭐ |
 
 ---
 
