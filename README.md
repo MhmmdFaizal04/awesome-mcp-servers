@@ -177,6 +177,7 @@ Maintained by Anthropic — battle-tested, production ready.
 | [pieces](https://github.com/pieces-app/pieces-mcp) | Pieces OS — personal code snippets and context | TypeScript | ⭐⭐⭐ |
 | [arxiv](https://github.com/blazickjp/arxiv-mcp-server) | arXiv — search and read research papers | Python | ⭐⭐⭐ |
 | [wikipedia](https://github.com/rudra-ravi/wikipedia-mcp) | Wikipedia — search and retrieve article content | Python | ⭐⭐⭐ |
+| [healthvietnam](https://github.com/healthvietnam/healthvietnam.com) | Health Vietnam — clinical reference, WHO Asia-Pacific calculators, and 8-language health guides via zero-auth Remote MCP (`https://healthvietnam.com/mcp`) | Remote HTTP | ⭐ |
 
 ---
 
