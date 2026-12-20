@@ -177,6 +177,7 @@ Maintained by Anthropic — battle-tested, production ready.
 | [pieces](https://github.com/pieces-app/pieces-mcp) | Pieces OS — personal code snippets and context | TypeScript | ⭐⭐⭐ |
 | [arxiv](https://github.com/blazickjp/arxiv-mcp-server) | arXiv — search and read research papers | Python | ⭐⭐⭐ |
 | [wikipedia](https://github.com/rudra-ravi/wikipedia-mcp) | Wikipedia — search and retrieve article content | Python | ⭐⭐⭐ |
+| [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) | Free model, pricing and documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separate and prepaid. | JavaScript | ⭐⭐ |
 
 ---
 
